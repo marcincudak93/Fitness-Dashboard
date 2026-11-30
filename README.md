@@ -4,7 +4,8 @@
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-Measures-6A39B1) ![Power Query](https://img.shields.io/badge/Power%20Query-ETL-4E2A94) ![Portfolio](https://img.shields.io/badge/Project-Data%20Analytics-6642A5)
 
-> **Live interactive report:** Public Power BI link to be added.  
+> **[Explore the interactive Power BI dashboard](https://app.powerbi.com/view?r=eyJrIjoiMTZmZGE2MjEtMDQ3OS00ZGFkLTgxMzUtNmZlMmRlNGYyMmQ5IiwidCI6Ijc1YzJlNGQ0LWQwNGMtNGNlOS1hMGVhLWM5NzViZGM0MTdlYiIsImMiOjF9&pageName=cfb28092cd03bbc38411)** — view all seven report pages online.  
+
 > This project was developed for a **KajoData dashboard competition** and is part of my data analytics portfolio.
 
 ## Dashboard preview
