@@ -7,6 +7,12 @@
 > **Live interactive report:** Public Power BI link to be added.  
 > This project was developed for a **KajoData dashboard competition** and is part of my data analytics portfolio.
 
+## Dashboard preview
+
+![Training Consistency & Breaks — Power BI dashboard](assets/training_consistency.png)
+
+*Training Consistency & Breaks — one of seven interactive report pages. The complete Power BI dashboard also contains other analyses and visualizations.*
+
 ## Overview
 
 The dashboard brings together recorded strength and accessory exercises, treadmill and other cardio activity, training dates, and body measurements. It is designed not only to visualize changes, but also to identify patterns, examine training consistency, and communicate evidence-based findings and limitations.
@@ -22,10 +28,6 @@ The dashboard brings together recorded strength and accessory exercises, treadmi
 | **Training Calendar** | Day-by-day training activity and frequency. |
 | **Consistency & Breaks** | Active training days, extended breaks, qualifying weeks and streaks. |
 | **Progress & Insights** | Activity distribution, exercise timelines, key findings, recommendations and data-quality considerations. |
-
-## Screenshots
-
-Screenshots from the report will be added to the [assets](assets/) folder. The interactive dashboard includes all seven pages; screenshots are only selected previews.
 
 ## Selected results
 
